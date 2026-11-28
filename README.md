@@ -1,4 +1,4 @@
-﻿# ZeloUCSal-projeto-completo
+﻿# ZeloUCSal
 O Zelo UCSal é um aplicativo Android, feito em Java e XML, para registrar ocorrências do campus (lâmpada queimada, vazamento, equipamento quebrado) com título, categoria, local, descrição, foto e endereço. Cada ocorrência tem um status (Aberta, Em andamento ou Resolvida) que pode ser alterado depois. Os dados ficam no próprio aparelho, em um banco SQLite, e o app funciona offline, exceto na busca do endereço pelo CEP.
 Ele reúne quatro conteúdos da disciplina em um único fluxo: Activities e navegação, SQLite (CRUD), permissão e câmera e consumo de API (ViaCEP).
 
