@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="ucsal_azul">#0B3A6F</color>
+    <color name="ucsal_azul_escuro">#082B52</color>
+    <color name="ambar">#F2A900</color>
+    <color name="ambar_escuro">#C98A00</color>
+    <color name="fundo">#F3F6FB</color>
+    <color name="texto">#1B2430</color>
+    <color name="texto_suave">#5B6675</color>
+    <color name="slogan">#C9DAEE</color>
+    <color name="status_aberta">#C62828</color>
+    <color name="status_aberta_fundo">#FDECEA</color>
+    <color name="status_andamento">#B35C00</color>
+    <color name="status_andamento_fundo">#FFF1DB</color>
+    <color name="status_resolvida">#2E7D32</color>
+    <color name="status_resolvida_fundo">#E6F4E7</color>
+</resources>

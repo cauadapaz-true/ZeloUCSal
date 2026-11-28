@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Theme.Ocorrencias" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <item name="colorPrimary">@color/ucsal_azul</item>
+        <item name="colorPrimaryVariant">@color/ucsal_azul_escuro</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/ambar</item>
+        <item name="colorSecondaryVariant">@color/ambar_escuro</item>
+        <item name="colorOnSecondary">@color/texto</item>
+        <item name="android:windowBackground">@color/fundo</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+    </style>
+
+    <style name="ImagemArredondada" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">12dp</item>
+    </style>
+
+</resources>
