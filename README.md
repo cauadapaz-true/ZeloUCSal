@@ -4,7 +4,7 @@ Ele reúne quatro conteúdos da disciplina em um único fluxo: Activities e nave
 
 Abrindo o projeto e gerando o APK
 
-1.	Descompacte ZeloUCSal-projeto-completo.zip em uma pasta sem acentos e sem espaços, por exemplo C:\Projetos\ZeloUCSal. Caminhos como C:\Users\Cauã\... fazem o build falhar no Windows.
+1.	Descompacte ZeloUCSal-projeto-completo.zip em uma pasta sem acentos e sem espaços, por exemplo C:\Projetos\ZeloUCSal. Caminhos como C:\Users\João\... fazem o build falhar no Windows.
 2.	No Android Studio, use File > Open e escolha a pasta ZeloUCSal (a que contém settings.gradle.kts).
 3.	Confirme em Trust Project e espere o *Sync* terminar. Na primeira vez ele baixa o Gradle e as bibliotecas, então precisa de internet.
 4.	Se aparecer "projeto Gradle não vinculado", clique em Vincular projeto Gradle e escolha o build.gradle.kts da raiz.
